@@ -413,3 +413,40 @@ footer {
   border-radius: 8px;
   box-shadow: 0 12px 35px rgb(25 33 44 / 12%);
 }
+
+/* CV button */
+
+.about-actions {
+  margin-top: 2rem;
+}
+
+.cv-button {
+  display: inline-block;
+  padding: 0.85rem 1.5rem;
+  color: var(--accent);
+  background: transparent;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.cv-button:hover {
+  color: var(--accent);
+  background: rgb(23 105 170 / 8%);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 16px rgb(23 105 170 / 12%);
+}
+
+.cv-button:focus-visible {
+  outline: 3px solid rgb(23 105 170 / 22%);
+  outline-offset: 3px;
+}
