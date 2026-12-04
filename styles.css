@@ -229,23 +229,53 @@ footer {
   letter-spacing: 0.01em;
 }
 
+/* Talks */
+
 .talk-list {
   margin: 0;
   padding: 0;
   list-style: none;
+  border-top: 1px solid var(--border);
 }
 
 .talk-list li {
-  padding: 0.9rem 0;
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  column-gap: 2rem;
+  align-items: start;
+  padding: 1.25rem 0;
   border-bottom: 1px solid var(--border);
 }
 
-.talk-year {
-  display: inline-block;
-  min-width: 4rem;
+.talk-date {
   color: var(--accent);
-  font-family: var(--font-main);
-  font-weight: 700;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.talk-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.talk-title {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.talk-location {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Stack the columns on narrow screens */
+
+@media (max-width: 560px) {
+  .talk-list li {
+    grid-template-columns: 1fr;
+    row-gap: 0.3rem;
+  }
 }
 
 /* About section */
