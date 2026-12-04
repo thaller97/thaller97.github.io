@@ -165,3 +165,31 @@ footer {
     padding: 3rem 0;
   }
 }
+
+.role {
+  margin: 0.75rem 0 2rem;
+  color: #24649b;
+  font-family: Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.talk-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talk-list li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.talk-year {
+  display: inline-block;
+  min-width: 4rem;
+  color: var(--accent);
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
