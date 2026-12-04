@@ -15,7 +15,7 @@
 
 <body>
   <header class="site-header">
-    <a class="name" href="#about">Timo Haller</a>
+    <a class="name" href="./">Timo Haller</a>
 
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
@@ -151,9 +151,25 @@
     <p>© <span id="year"></span> Timo Haller</p>
   </footer>
 
-  <script>
+    <script>
     document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+        new Date().getFullYear();
+
+    if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+    }
+
+    window.addEventListener("load", function () {
+        if (window.location.hash) {
+        history.replaceState(
+            null,
+            "",
+            window.location.pathname + window.location.search
+        );
+        }
+
+        window.scrollTo(0, 0);
+    });
+    </script>
 </body>
 </html>
