@@ -457,3 +457,54 @@ footer {
   outline: 3px solid rgb(23 105 170 / 22%);
   outline-offset: 3px;
 }
+
+/* Contact */
+
+.contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 2.5rem;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  background: #eaf4fb;
+  border: 1px solid #c9e2f4;
+  border-radius: 8px;
+}
+
+.contact-column h3 {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.contact-column a {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.contact-address {
+  padding-left: 2.5rem;
+  border-left: 1px solid #bdd9ed;
+}
+
+.contact-address address {
+  color: var(--text);
+  font-style: normal;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .contact-card {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .contact-address {
+    padding-top: 1.75rem;
+    padding-left: 0;
+    border-top: 1px solid #bdd9ed;
+    border-left: 0;
+  }
+}
