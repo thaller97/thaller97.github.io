@@ -178,9 +178,9 @@ h3 {
   line-height: 1.2;
   text-decoration: none;
   transition:
-    background-color 150ms ease,
-    border-color 150ms ease,
-    transform 150ms ease;
+    background-color 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
 }
 
 .paper-button:hover {
@@ -440,10 +440,17 @@ footer {
 }
 
 .cv-button:hover {
-  color: var(--accent);
-  background: rgb(23 105 170 / 8%);
-  transform: translateY(-1px);
-  box-shadow: 0 5px 16px rgb(23 105 170 / 12%);
+  color: #125b91;
+  background-color: #eaf4fb;
+  border-color: #3981b8;
+  box-shadow: none;
+  transform: none;
+}
+
+.cv-button:active {
+  color: #0f507f;
+  background-color: #deedf8;
+  border-color: #2f73a8;
 }
 
 .cv-button:focus-visible {
