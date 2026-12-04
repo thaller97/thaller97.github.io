@@ -128,6 +128,18 @@ h3 {
   text-decoration: none;
 }
 
+/* Paper styles */
+
+/* Paper abstract */
+
+.paper-abstract {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
+/* Working-paper label */
+
 .paper {
   margin-top: 1.5rem;
   padding: 1.5rem;
@@ -145,6 +157,45 @@ h3 {
 .unavailable {
   color: var(--muted);
 }
+
+.paper-status {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.paper-button {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  color: #ffffff;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
+
+.paper-button:hover {
+  color: #ffffff;
+  background: #125589;
+  border-color: #125589;
+  transform: translateY(-1px);
+}
+
+.paper-button:focus-visible {
+  outline: 3px solid rgb(23 105 170 / 25%);
+  outline-offset: 3px;
+}
+
+
 
 footer {
   padding: 2rem 0;
