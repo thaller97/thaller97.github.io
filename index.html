@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Personal academic website of Your Name."
+  >
+  <title>Your Name | Researcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="name" href="/">Your Name</a>
+
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#about">About</a>
+      <a href="files/cv.pdf">CV</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Researcher · Your Institution</p>
+
+      <h1>Your Name</h1>
+
+      <p class="summary">
+        I am a researcher working on topic one, topic two, and topic three.
+        This website contains my current research and curriculum vitae.
+      </p>
+
+      <div class="links">
+        <a class="button" href="files/cv.pdf">View CV</a>
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="https://scholar.google.com/">Google Scholar</a>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Working papers</h2>
+
+      <article class="paper">
+        <p class="paper-status">Working paper</p>
+        <h3>Title of First Working Paper</h3>
+
+        <p class="authors">
+          Your Name, Coauthor Name
+        </p>
+
+        <p>
+          A short abstract or two-sentence description of the paper will
+          appear here.
+        </p>
+
+        <div class="paper-links">
+          <span class="unavailable">PDF coming soon</span>
+          <span class="unavailable">Abstract</span>
+          <span class="unavailable">Code</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <p class="paper-status">Work in progress</p>
+        <h3>Title of Second Research Project</h3>
+
+        <p class="authors">Your Name</p>
+
+        <p>
+          A short description of the research question will appear here.
+        </p>
+
+        <div class="paper-links">
+          <span class="unavailable">Draft coming soon</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+
+      <p>
+        I am a position at Your Institution. My research focuses on your
+        primary fields and research questions.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
