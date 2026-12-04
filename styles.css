@@ -516,3 +516,38 @@ footer {
     border-left: 0;
   }
 }
+
+/* Mobile About layout */
+
+@media (max-width: 800px) {
+  #about {
+    padding-top: 4rem;
+  }
+
+  #about .about-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  #about .profile-figure {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+    width: min(260px, 75vw);
+    margin: 0;
+  }
+
+  #about .about-content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  #about h1,
+  #about .role {
+    text-align: center;
+  }
+
+  #about .about-actions {
+    text-align: center;
+  }
+}
