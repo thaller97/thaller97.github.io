@@ -151,6 +151,31 @@ h3 {
   hyphens: auto;
 }
 
+/* Paper DOI */
+
+.paper-doi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1.25rem 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.paper-doi:empty {
+  display: none;
+}
+
+.paper-doi-label {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.paper-doi a {
+  overflow-wrap: anywhere;
+}
+
+
 /* Working-paper label */
 
 .paper {
